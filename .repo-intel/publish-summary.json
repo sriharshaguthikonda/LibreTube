@@ -1,0 +1,39 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/LibreTube",
+    "generatedAt":  "2026-06-01T06:20:28.6817128Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  4,
+    "totalBytes":  24485255,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "cda4a81ea212ab8e53442b3db39e96da9f3d0f11",
+                     "path":  ".repo-intel/branches/remote-origin/master__cda4a81ea212/repo-map-full.json",
+                     "bytes":  6172970
+                 },
+                 {
+                     "name":  "renovate/activity",
+                     "ref":  "refs/remotes/origin/renovate/activity",
+                     "commit":  "e0518871cf2007a21abf62a3e882d193e0dcc222",
+                     "path":  ".repo-intel/branches/remote-origin/renovate-activity__e0518871cf20/repo-map-full.json",
+                     "bytes":  6099350
+                 },
+                 {
+                     "name":  "renovate/navigation",
+                     "ref":  "refs/remotes/origin/renovate/navigation",
+                     "commit":  "0c5db12cbe9a079d9c273388a6318dac7205f7bf",
+                     "path":  ".repo-intel/branches/remote-origin/renovate-navigation__0c5db12cbe9a/repo-map-full.json",
+                     "bytes":  6099351
+                 },
+                 {
+                     "name":  "renovate/workruntime",
+                     "ref":  "refs/remotes/origin/renovate/workruntime",
+                     "commit":  "9389ac5b0c91ef00626dcd4c2a89f5a5138d797e",
+                     "path":  ".repo-intel/branches/remote-origin/renovate-workruntime__9389ac5b0c91/repo-map-full.json",
+                     "bytes":  6099352
+                 }
+             ]
+}
